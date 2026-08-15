@@ -1,0 +1,706 @@
+@media only screen and (min-width: 200px) and (max-width: 1450px){
+}
+@media only screen and (min-width: 200px) and (max-width: 1199px) {
+	.banner_inner h2 {
+		font-size: 38px;
+	}
+	.tabs_inner h2 {
+    font-size: 35px;
+   
+}
+
+.overlay__team span {
+    color: #000000;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+	.tabs_inner ul li img {
+		height: 320px;
+		object-fit: cover;
+	}
+
+	section.sec_4:after {
+		max-width: 530px;
+		right: 0;
+		top: 30px;
+	}
+
+	.ceta_inner {
+		width: 80%;
+	}
+
+	.ceta_inner h2 br {
+		display: none;
+	}
+
+	.form_bottom form .input_inner,
+	.form_bottom form .textarea_wrap {
+		margin: 0 15px 0 0;
+	}
+}
+@media only screen and (min-width: 200px) and (max-width: 1024px){
+	.overlay__team h5 {
+    font-size: 16px;
+}
+	section.sec_8 .row.form_row.mt-5 .col-lg-4.col-md-12 {
+    display: none;
+}
+
+section.sec_8  .row.form_row.mt-5 {
+    justify-content: center;
+}
+.service-thumbnail {
+   
+    padding: 60px 20px;
+   
+}
+.banner_inner h1 {
+   font-size: clamp(22px, 5vw + 10px, 33px);
+   
+}
+.baner-formwrp h4 span {
+    
+    font-size: clamp(25px, 6vw + 10px, 30px);
+    
+}
+.baner-formwrp h4 {
+
+    font-size: clamp(18px, 4vw + 10px, 28px);
+   
+}
+    .tabs_inner h2 {
+       
+        margin-bottom: 1.5rem;
+    }
+	.tabs_inner h2 {
+        font-size: 30px;
+    }
+	.ceta_inner h2 {
+   
+    font-size: 30px;
+}
+}
+@media (max-width: 992px){
+    .getquot .modal-dialog {
+    width: 60% !important;
+    max-width: 60% !important;
+    top: 30px !important;
+}
+.footer_cta:after {
+    display: none;
+}
+
+
+}
+
+
+
+@media only screen and (min-width: 200px) and (max-width: 991px){
+	section.sec_4:after{
+		display: none;
+	}
+
+	.ceta_inner {
+        width: 100%;
+        margin: 0 auto;
+    }
+	.overlay__team span {
+     
+        font-size: 12px;
+     
+    }
+	.overlay__team span {
+       
+        font-size: 12px;
+        
+    }
+	.team__img__Sec img {
+    width: 170px;
+    height: 170px;
+    
+}
+	.service-thumbnail h3 {
+    font-size: 14px;
+   
+}
+.global_btn {
+        justify-content: center;
+    }
+	.banner_inner {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+	section.sec_1 {
+
+    padding: 190px 0 60px 0;
+}
+	.baner-formwrp {
+    width: 80%;
+    float: unset;
+    margin: 0 auto;
+    margin-top: 3.5rem;
+}
+    .getquot .modal-dialog {
+    width: 60% !important;
+    max-width: 60% !important;
+    top: 30px !important;
+}
+.tabs_inner ul li img {
+    height: 410px;
+    margin-bottom: 1.5rem;
+}
+}
+
+@media (max-width: 769px){
+    .iti{
+    margin-bottom: 15px;
+    width: 100%;
+}
+    .baner-formwrp {
+    width: 90%;
+}
+    .getquot {
+        height: 560px !important;
+        top: 72px !important;
+    }
+    
+        .getquot .modal-dialog {
+        width: 90% !important;
+        max-width: 90% !important;
+        top: 0px !important;
+    }
+    
+    .getquot .popup_content_wrap input[type="submit"] {
+    width: 100%;
+    border-radius: 5px;
+    font-size: 18px;
+    color: #fff;
+    background: #1c1b36;
+    height: 50px;
+}
+
+section.sec_1 {
+    padding: 120px 0 60px 0 !important;
+}
+
+
+#notification {
+    bottom: 2% !important;
+    left: 30% !important;
+}
+
+#notification {
+    padding: 15px;
+}
+
+#notification p {
+    font-size: 12px;
+}
+
+
+
+
+}
+@media only screen and (max-width: 767px) {
+    .iti{
+    margin-bottom: 15px;
+    width: 100%;
+}
+.team__img__Sec img {
+    height: auto;
+    object-fit: cover;
+}
+	ul#myTab {
+    flex-wrap: nowrap;
+    overflow: hidden;
+    overflow-x: scroll;
+    justify-content: space-around;
+}
+	.popup_main_hd h2 {
+		padding: 0 !important;
+		font-size: 17px!important;
+		margin: 0 0 10px 0 !important;
+	}
+	.privacy {
+    text-align: start !important;
+}
+.privacy.text-center {
+    text-align: start !important;
+}
+.privacy.text-end {
+    text-align: start !important;
+}
+	.banner_inner {
+    text-align: center;
+    margin-bottom: 60px;
+}
+.global_btn {
+    justify-content: center;
+}
+	.customModal:before {
+    position: absolute;
+    content: "";
+    background: #000000a8;
+    height: 100%;
+    width: 100%;
+	display: none;
+    top: 56%;
+    right: 0;
+    left: 0;
+    z-index: 99999;
+}
+.sec_3 .global_btn{margin-left: 0px;}
+
+	.popup_content_wrap input,
+	.popup_content_wrap textarea {
+		margin: 0 0 10px 0 !important;
+	}
+
+	.popup_main_hd {
+		position: relative !important;
+		top: -18px !important;
+	}
+
+	.popup_content_wrap form {
+		position: relative !important;
+		top: -17px !important;
+	}
+
+
+	div#exampleModal {
+		height: 560px !important;
+		/* position: relative; */
+		top: 151px;
+	}
+
+	.row.align-items-center.here_1_row {
+		display: flex !important;
+		place-content: center !important;
+	}
+
+	button.btn-close {
+		position: absolute !important;
+		left: unset !important;
+		right: 34px !important;
+		bottom: unset !important;
+		top: 29px !important;
+		padding: 3px !important;
+	}
+
+	button.btn-close:before {
+		position: relative !important;
+		left: 12px !important;
+		top: 0 !important;
+	}
+
+	button.btn-close:after {
+		position: relative !important;
+		left: 12px !important;
+		top: -26px !important;
+	}
+
+	.popup_img {
+		display: none;
+	}
+
+	.popup_content_wrap input[type="submit"] {
+		position: unset;
+	}
+
+	.modal-content {
+		padding-bottom: 0;
+		padding-left: 21px;
+		padding-right: 15px;
+		/* border-bottom-right-radius: 21px !important; */
+		padding-top: 0;
+	}
+
+	.modal-dialog {
+		max-width: 96% !important;
+	}
+
+	.content_wrap img {
+		width: 100%;
+	}
+
+	#regForm {
+		width: 100%;
+		height: fit-content !important;
+	}
+
+	.parent_fields .inner_field select {
+		/* width: 100% !IMPORTANT; */
+	}
+
+	.parent_fields {
+		display: flex;
+		flex-wrap: wrap;
+	}
+
+	.parent_fields .inner_field {
+		flex: 0 0 134px !important;
+	}
+
+	.tab ul li input {
+		width: 12px !important;
+		display: flex;
+	}
+
+
+	.global_btn button {
+		padding: 0;
+		font-size: 15px;
+	}
+
+	header.main_header .col-md-8 {
+		display: none;
+	}
+
+	.bagde_logo ul {
+		flex-wrap: wrap;
+		justify-content: center;
+		margin-bottom: 50px !important;
+	}
+
+	section.sec_7:after {
+		display: none;
+	}
+
+	.footer_cta:after {
+		display: none;
+	}
+
+	section.sec_1 {
+		height: auto;
+		padding: 200px 0 60px !important;
+		background: url(../images/banner-2.jpg);
+	}
+
+	.logo {
+		text-align: center;
+	}
+
+	.banner_inner h2 {
+		font-size: 30px;
+		line-height: 40px;
+	}
+
+	.rating_wrap ul {
+		justify-content: center;
+	}
+
+	.bagde_logo ul li {
+		flex: 0 0 50%;
+		text-align: center;
+		margin: 0 0 20px 0px;
+	}
+
+	.bagde_logo ul li img {
+		width: 70%;
+	}
+
+	.banner__form__sec {
+		width: 100%;
+	}
+
+	.content_wrap {
+		text-align: center;
+	}
+
+	.contant_wrap h2 {
+		font-size: 24px;
+		line-height: 34px;
+	}
+
+	.contant_wrap {
+		margin: 30px 0 30px 0;
+	}
+
+	.tabs_inner p {
+		width: 100%;
+		font-size: 16px;
+		line-height: 25px;
+	}
+
+
+	ul#myTab li.nav-item button {
+		width: max-content;
+		padding: 0 17px  !important;
+		font-size: 15px;
+	}
+
+	.tabs_inner ul li img {
+		width: 100%;
+		height: auto;
+	}
+
+	section.sec_4 {
+		height: auto;
+	}
+
+	.ceta_inner h2 {
+		font-size: 28px;
+		line-height: 38px;
+	}
+
+	.ceta_inner h2 br {
+		display: none;
+	}
+
+	.tabs_inner h2 {
+		font-size: 30px;
+		line-height: 40px;
+	}
+
+	.team__img__Sec {
+	}
+
+	.testimonial_wrap ul li {
+		display: block !important;
+	}
+
+	.testimonial_wrap ul li .book_left img {
+		display: block;
+		margin: auto;
+		margin-bottom: 30px;
+	}
+
+	.book_right_content p {
+		font-size: 17px;
+		line-height: 30px;
+	}
+
+	.client_inner h2 {
+		font-size: 30px;
+		line-height: 40px;
+	}
+
+	.row.form_row {
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+
+	.form_bottom h2 {
+		font-size: 30px;
+		line-height: 40px;
+	}
+
+	.form_bottom p {
+		width: 100%;
+		font-size: 16px;
+		line-height: 25px;
+	}
+
+	.form_bottom form {
+		display: block;
+	}
+
+	
+
+	.textarea_wrap {
+		margin: 10px 0 0px 0 !important;
+	}
+
+
+	.form_bottom form .input_inner {
+		margin: 0 !important;
+	}
+
+	div#accordionExample {
+		width: 100%;
+	}
+
+	.row.cta_row {
+		padding: 30px 15px;
+	}
+
+	.footer_cta_btn {
+		text-align: center;
+		margin: 40px 0 0 0;
+	}
+
+	.footer_cta p {
+		width: 100%;
+	}
+
+	.footer_cta h2 {
+		font-size: 26px;
+	}
+
+	.footer_info {
+		margin: 30px 0 0 0;
+	}
+
+	.tabs_inner ul.tabs_slider li {
+		/* flex: 0 0 30%; */
+		margin: 0 10px 10px 0;
+	}
+
+	section.sec_4:after {
+		display: none;
+	}
+
+	.ceta_inner {
+		width: 100%;
+	}
+
+	h2 {}
+
+	.ceta_inner p {
+		width: 100%;
+		font-size: 16px;
+		font-weight: 400;
+	}
+
+	div#Writing {}
+
+	div#myTabContent {}
+
+	.tabs_inner .row.align-items-center {
+		margin-top: 30px;
+	}
+
+	.author_tabs_img {
+		margin: 0 0 30px 0;
+	}
+
+	section.sec_5 {
+		padding-top: 0;
+	}
+
+	.team_wrap h2 {
+		font-size: 30px;
+	}
+
+	section.sec_3.sec_7 {
+		padding: 30px 0;
+	}
+
+	section.sec_3.sec_7 .content_wrap {
+		margin: 30px 0 0 0;
+	}
+
+	.client_inner.book_inner p {
+		width: 100%;
+		font-size: 16px;
+		font-weight: 400;
+	}
+
+	.client_inner p {
+		width: 100%;
+		font-size: 16px;
+	}
+	.logo img{width: 30%;}
+	.main_header .menu{display:none;}
+	.baner-formwrp{width:100% !important;}
+	.baner-formwrp input.btnmain{top: 0 !important;}
+	.modal-content.cone.cone{width: 95% !important;
+        left: 0 !important;}
+        .modal-content form.leadForm{padding: 0px 5px !important;}
+        .service-thumbnail{padding: 40px 20px !important;}
+        .service-thumbnail h3 br{display: none}
+	
+
+}
+
+@media only screen and (min-width: 200px) and (max-width: 768px) {
+	.baner-formwrp {
+     
+        margin-top: 0;
+    }
+	.accordion-item button.accordion-button {
+    padding-right: 80px ;
+}
+    .bagde_logo ul img {
+    width: 85%;
+}
+    section.sec_1 {
+        padding: 200px 0 60px 0 !important;
+    }
+.service-thumbnail {
+  
+    padding: 60px 12px;
+    background: #e9e9e9;
+   
+}
+.tabs_inner h2 {
+  
+    font-size: 29px;
+   
+}
+    section.sec_4:after {
+        max-width: 380px;
+        right: 0;
+        top: 190px;
+    }
+    .baner-formwrp h4 span {
+   
+    font-size: clamp(25px, 6vw + 10px, 33px);
+   
+}
+.baner-formwrp h4 {
+       font-size: clamp(18px, 4vw + 10px, 29px);
+   
+}
+.infor_wrap p, .infor_wrap p a {
+
+   
+    font-size: 14px;
+   
+}
+}
+
+@media only screen and (min-width: 200px) and (max-width: 766px) {
+    .iti input {
+    width: 100%;
+    margin-bottom: 15px;
+}
+.top-bar .col-lg-6.text-start ,.top-bar .col-lg-6.text-end {
+    text-align: center !important;
+}
+.submit {
+    display: inline;
+}
+.top-bar {
+    display: none;
+}
+.client_inner p {
+    font-size: 14px;
+}
+
+.right_form_img {display: none;}
+}
+
+@media only screen and (min-width: 200px) and (max-width: 575px) {
+	section {
+    padding: 60px 0 !important;
+}
+	    .banner_inner h1 {
+        font-size: 24px;
+    }
+
+section.sec_3.wrap_sec .contant_wrap {margin: 0;}
+.author_tabs_content {
+    text-align: left;
+    margin-bottom: 20px;
+}
+    section.sec_1 {
+        padding: 140px 0 60px 0 !important;
+    }
+	section.sec_3 .tabs_inner {
+    margin-top: 1.5rem !important;
+}
+}
+@media only screen and (min-width: 200px) and (max-width: 425px) {
+.sec_5 .col-lg-3.col-md-3.col-sm-6.col-6 {
+    width: 100%;
+}
+
+.overlay__team {
+    padding-bottom: 0;
+}
+}
+
+
+
+    

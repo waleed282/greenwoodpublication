@@ -1,0 +1,2 @@
+[29-May-2025 19:19:41 UTC] PHP Warning:  move_uploaded_file(uploads/1748546381_call-icon.png): failed to open stream: No such file or directory in /home/greefhxk/public_html/submit_form.php on line 19
+[29-May-2025 19:19:41 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpeCxsQ9' to 'uploads/1748546381_call-icon.png' in /home/greefhxk/public_html/submit_form.php on line 19
